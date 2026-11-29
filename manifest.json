@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.0",
-    "url": "app-3.6.0.asar",
-    "sha256": "9b8f8f870af25c6d1bafdc256ceb8eb1db646601087eb4e10d024518cc382c62",
-    "sig": "YpLvtGSTkR3PcapbbrhmNYbGEDwPtpkIi7mWuRSEvhVqocuKkU-ezOsQsz-SobwTEPQB8_kcpxsaiPVrae48Bg",
-    "notes": "Sayıcı 3.6.0: n11 ve Hepsiburada siparişleri de otomatik gelir (Ayarlar → Pazaryeri); barkodla eşleşir, stoktan düşer, iptal/iadede geri eklenir.",
+    "version": "3.6.1",
+    "url": "app-3.6.1.asar",
+    "sha256": "ad4ac5d23cd2fc217c82ebc2db4de25498e6568ff91b409ef28a58673edb3c8a",
+    "sig": "F65w9W4NiEk0-But4vKg9WiENRHfflmw44V5tp9i9ujbvw8ZqwQWM-uDxl7bZQwmASF79fkk7wURTc7Lqn3VAQ",
+    "notes": "Sayıcı 3.6.1: Muhasebeci dosyası yenilendi — nakit / kart / havale ayrımı, masraflar, maaş ve avans ayrı sayfalarda, günlük döküm, her sayfada toplam satırı; ekran sadeleşti (Raporlar → Muhasebeci). Nakit satış tutarında para üstü hatası düzeltildi.",
     "mandatory": false,
-    "publishedAt": "2026-11-29T03:00:49.535Z"
+    "publishedAt": "2026-11-29T14:13:39.087Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T03:00:49.536Z"
+  "updatedAt": "2026-11-29T14:13:39.095Z"
 }
