@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.3",
-    "url": "app-3.6.3.asar",
-    "sha256": "14846e9e58140f3d079bc178bcaa2b22f44642559e8216430a05cae93820394b",
-    "sig": "Ver0At2djNyYtLIwEkA9LowHZZrLcMxiCed85SpVq5Uxfw-dq-_3vKtrCywQuFGCNyGc7kg6kkzwRpmlMq2bAA",
-    "notes": "Sayıcı 3.6.3: Gruplu sol menü geri geldi • Göz yormayan temalar: açık temalar yumuşatıldı, yeni Gül kurusu (koyu) teması (üstteki ◐ düğmesi veya Ayarlar) • Ana Sayfa ve Ürünler ekranı sadeleşti (filtreler ve Excel/katalog işlemleri tek listede)",
+    "version": "3.6.4",
+    "url": "app-3.6.4.asar",
+    "sha256": "b3a8132864321a6722e5346953f77ea32ec196f50663937b7782647ff9f7b4e6",
+    "sig": "Ed-ouiKsy4lfGGvHiFkmURa19s72MVsoJQZWhOt04NwVBVNF6A5-BCaMdKoeVTfNxsGiLEG9yFqdpK3KiXV2BA",
+    "notes": "Sayıcı 3.6.4: Raporlar ilk açıldığında son 30 günü gösterir",
     "mandatory": false,
-    "publishedAt": "2026-11-29T20:55:06.962Z"
+    "publishedAt": "2026-11-29T22:21:56.474Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T20:55:06.970Z"
+  "updatedAt": "2026-11-29T22:21:56.482Z"
 }
