@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.4.5",
-    "url": "app-3.4.5.asar",
-    "sha256": "56aa0dc10b26206e6cfbb06a9ed871403335f6518b45a087b2c82fb2378ebae3",
-    "sig": "Kji8JWCiOctERe8EFxFoawmx2LzMdEwFY4tJ4u1l88hhk1HFnCTlQrMjYniZpZBIBNLvzMMYG7_9c0pYpdXwDQ",
-    "notes": "Sayıcı 3.4.5: Mobilyacıya yeni Mobilya Satışı ekranı (müşteri, satış tarihi, peşinat, taksit, teslim bekliyor takibi) • Mobilya kartında ürün tipi: koltuk, yatak, dolap… seçince yalnızca ilgili alanlar",
+    "version": "3.4.6",
+    "url": "app-3.4.6.asar",
+    "sha256": "3b4cf197b7d70d6f14d84c18f92f54f2ae543c2145dc833ddc10f8505d5c58c0",
+    "sig": "iByZglh2wV6zPi0kjRavmVR7Z15jlkBDLd7QnJF4r-jXFsP_fQxe87UrlY1Ov-DBZVXZJZqCHJLJ5WxdvLpjBA",
+    "notes": "Sayıcı 3.4.6: Mobilyacıda Reçeteler menüsü kaldırıldı (yalnızca ilgili işletme türlerinde görünür)",
     "mandatory": false,
-    "publishedAt": "2026-11-29T01:14:16.430Z"
+    "publishedAt": "2026-11-29T01:37:12.879Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T01:14:16.439Z"
+  "updatedAt": "2026-11-29T01:37:12.887Z"
 }
