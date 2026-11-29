@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.4.4",
-    "url": "app-3.4.4.asar",
-    "sha256": "f640cc76724def7bc7973d2383bae39b8c69dd76cb98c39d61590e58a432f4b1",
-    "sig": "6DIGC6-5J4vFnO_O2ENnxm4VLpSvbyjS5bmIApJxH9TIFyfetZl-NrfdosTQctNCvneP-G1Kl5dDHQt3FFzvBQ",
-    "notes": "Sayıcı 3.4.4: Şubeler ekranında Buluttaki Dükkânlar: Sayıcı Bulut ile bağlı her dükkânın bugünkü/aylık cirosu, kârı, kasası, veresiyesi ve kritik stokları tek ekranda",
+    "version": "3.4.5",
+    "url": "app-3.4.5.asar",
+    "sha256": "56aa0dc10b26206e6cfbb06a9ed871403335f6518b45a087b2c82fb2378ebae3",
+    "sig": "Kji8JWCiOctERe8EFxFoawmx2LzMdEwFY4tJ4u1l88hhk1HFnCTlQrMjYniZpZBIBNLvzMMYG7_9c0pYpdXwDQ",
+    "notes": "Sayıcı 3.4.5: Mobilyacıya yeni Mobilya Satışı ekranı (müşteri, satış tarihi, peşinat, taksit, teslim bekliyor takibi) • Mobilya kartında ürün tipi: koltuk, yatak, dolap… seçince yalnızca ilgili alanlar",
     "mandatory": false,
-    "publishedAt": "2026-11-24T21:25:54.817Z"
+    "publishedAt": "2026-11-29T01:14:16.430Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-24T21:25:54.827Z"
+  "updatedAt": "2026-11-29T01:14:16.439Z"
 }
