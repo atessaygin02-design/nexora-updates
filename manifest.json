@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.4",
-    "url": "app-3.6.4.asar",
-    "sha256": "b3a8132864321a6722e5346953f77ea32ec196f50663937b7782647ff9f7b4e6",
-    "sig": "Ed-ouiKsy4lfGGvHiFkmURa19s72MVsoJQZWhOt04NwVBVNF6A5-BCaMdKoeVTfNxsGiLEG9yFqdpK3KiXV2BA",
-    "notes": "Sayıcı 3.6.4: Raporlar ilk açıldığında son 30 günü gösterir",
+    "version": "3.6.5",
+    "url": "app-3.6.5.asar",
+    "sha256": "efd71a1f1fe3b4b253eb247927e07a090baceec5ed65700ce7a6e6bc3a9b5482",
+    "sig": "_OvO3v6mT7LlPdkVaOSCMA7busYqAERM6FMXr9CUlru09h81CFmRBhlKICqdvUA6EXQbNLYqi2xLGu2aghu8Dw",
+    "notes": "Sayıcı 3.6.5: Yapay zekâ asistanı düzeltildi — geçersiz veya yoğun modelde otomatik olarak çalışan modele geçer; ayarlarda model listeden seçilir; asistan kategori, saatlik satış ve düşük kâr verisini doğru okur",
     "mandatory": false,
-    "publishedAt": "2026-11-29T22:21:56.474Z"
+    "publishedAt": "2026-11-29T23:11:35.904Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T22:21:56.482Z"
+  "updatedAt": "2026-11-29T23:11:35.913Z"
 }
