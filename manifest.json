@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.5",
-    "url": "app-3.6.5.asar",
-    "sha256": "efd71a1f1fe3b4b253eb247927e07a090baceec5ed65700ce7a6e6bc3a9b5482",
-    "sig": "_OvO3v6mT7LlPdkVaOSCMA7busYqAERM6FMXr9CUlru09h81CFmRBhlKICqdvUA6EXQbNLYqi2xLGu2aghu8Dw",
-    "notes": "Sayıcı 3.6.5: Yapay zekâ asistanı düzeltildi — geçersiz veya yoğun modelde otomatik olarak çalışan modele geçer; ayarlarda model listeden seçilir; asistan kategori, saatlik satış ve düşük kâr verisini doğru okur",
+    "version": "3.6.6",
+    "url": "app-3.6.6.asar",
+    "sha256": "5d78731f06d32aa6a3b9e1130b553448bb6ac2b8113be81547971552b874c5e7",
+    "sig": "ZRxPMJ8Pi2lJ1YGkpHicCdJQSD3HnqK8ATJhEc7HXHM0YdUOQMDWWEtT1FRj0Y_Cm1PX6JSec42vH_80r_75DA",
+    "notes": "Sayıcı 3.6.6: Telefon patron panelinde kasa geçmişi (son 14 gün: açılış-kapanış, nakit/kart/havale, sayım farkı)",
     "mandatory": false,
-    "publishedAt": "2026-11-29T23:11:35.904Z"
+    "publishedAt": "2026-11-29T23:34:27.761Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T23:11:35.913Z"
+  "updatedAt": "2026-11-29T23:34:27.779Z"
 }
