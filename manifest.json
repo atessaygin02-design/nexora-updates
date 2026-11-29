@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.1",
-    "url": "app-3.6.1.asar",
-    "sha256": "ad4ac5d23cd2fc217c82ebc2db4de25498e6568ff91b409ef28a58673edb3c8a",
-    "sig": "F65w9W4NiEk0-But4vKg9WiENRHfflmw44V5tp9i9ujbvw8ZqwQWM-uDxl7bZQwmASF79fkk7wURTc7Lqn3VAQ",
-    "notes": "Sayıcı 3.6.1: Muhasebeci dosyası yenilendi — nakit / kart / havale ayrımı, masraflar, maaş ve avans ayrı sayfalarda, günlük döküm, her sayfada toplam satırı; ekran sadeleşti (Raporlar → Muhasebeci). Nakit satış tutarında para üstü hatası düzeltildi.",
+    "version": "3.6.2",
+    "url": "app-3.6.2.asar",
+    "sha256": "1172c95694cb17e2b7d6a8d076c2df1df4adcfc62fbfb7ebe5dc222958c35cf3",
+    "sig": "tYvMxmOC-4cSaR2Lyubhr1w85zWQn3fgqnMHEtLzxLTYyVIlV9i-Sa_KaNrze5E__9_W2mzL_SwCI3Z0R7_VAg",
+    "notes": "Sayıcı 3.6.2: Sade menü — günlük ekranlar üstte, az kullanılanlar Diğer araçlar altında (Ayarlar → Genel → Sade menü ile kapatılabilir) • Raporlarda 5 ana sekme + Diğer raporlar listesi",
     "mandatory": false,
-    "publishedAt": "2026-11-29T14:13:39.087Z"
+    "publishedAt": "2026-11-29T20:38:11.055Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T14:13:39.095Z"
+  "updatedAt": "2026-11-29T20:38:11.057Z"
 }
