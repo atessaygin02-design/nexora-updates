@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.2",
-    "url": "app-3.6.2.asar",
-    "sha256": "1172c95694cb17e2b7d6a8d076c2df1df4adcfc62fbfb7ebe5dc222958c35cf3",
-    "sig": "tYvMxmOC-4cSaR2Lyubhr1w85zWQn3fgqnMHEtLzxLTYyVIlV9i-Sa_KaNrze5E__9_W2mzL_SwCI3Z0R7_VAg",
-    "notes": "Sayıcı 3.6.2: Sade menü — günlük ekranlar üstte, az kullanılanlar Diğer araçlar altında (Ayarlar → Genel → Sade menü ile kapatılabilir) • Raporlarda 5 ana sekme + Diğer raporlar listesi",
+    "version": "3.6.3",
+    "url": "app-3.6.3.asar",
+    "sha256": "14846e9e58140f3d079bc178bcaa2b22f44642559e8216430a05cae93820394b",
+    "sig": "Ver0At2djNyYtLIwEkA9LowHZZrLcMxiCed85SpVq5Uxfw-dq-_3vKtrCywQuFGCNyGc7kg6kkzwRpmlMq2bAA",
+    "notes": "Sayıcı 3.6.3: Gruplu sol menü geri geldi • Göz yormayan temalar: açık temalar yumuşatıldı, yeni Gül kurusu (koyu) teması (üstteki ◐ düğmesi veya Ayarlar) • Ana Sayfa ve Ürünler ekranı sadeleşti (filtreler ve Excel/katalog işlemleri tek listede)",
     "mandatory": false,
-    "publishedAt": "2026-11-29T20:38:11.055Z"
+    "publishedAt": "2026-11-29T20:55:06.962Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T20:38:11.057Z"
+  "updatedAt": "2026-11-29T20:55:06.970Z"
 }
