@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.5.0",
-    "url": "app-3.5.0.asar",
-    "sha256": "ca9a629ed0d5ebc0ed75be4024e004cfebdda21eccb8fec39007e9cc506cc0d8",
-    "sig": "dHoYgM679DbYWHlsGLwVvAVkXQsqMsaFZKKzrU05b-5MTyT5kTgpu1lNf1gO3G1A0tvOmoH0HOf8KguuG9DQCQ",
-    "notes": "Sayıcı 3.5.0: Trendyol entegrasyonu — siparişler otomatik gelir, barkodla eşleşir, stoktan düşer (iptalde geri eklenir), kargo durumu güncellenir; isteğe bağlı stok gönderimi. Ayarlar → Pazaryeri",
+    "version": "3.6.0",
+    "url": "app-3.6.0.asar",
+    "sha256": "9b8f8f870af25c6d1bafdc256ceb8eb1db646601087eb4e10d024518cc382c62",
+    "sig": "YpLvtGSTkR3PcapbbrhmNYbGEDwPtpkIi7mWuRSEvhVqocuKkU-ezOsQsz-SobwTEPQB8_kcpxsaiPVrae48Bg",
+    "notes": "Sayıcı 3.6.0: n11 ve Hepsiburada siparişleri de otomatik gelir (Ayarlar → Pazaryeri); barkodla eşleşir, stoktan düşer, iptal/iadede geri eklenir.",
     "mandatory": false,
-    "publishedAt": "2026-11-29T02:34:36.128Z"
+    "publishedAt": "2026-11-29T03:00:49.535Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T02:34:36.129Z"
+  "updatedAt": "2026-11-29T03:00:49.536Z"
 }
