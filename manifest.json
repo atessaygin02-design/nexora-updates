@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.4.6",
-    "url": "app-3.4.6.asar",
-    "sha256": "3b4cf197b7d70d6f14d84c18f92f54f2ae543c2145dc833ddc10f8505d5c58c0",
-    "sig": "iByZglh2wV6zPi0kjRavmVR7Z15jlkBDLd7QnJF4r-jXFsP_fQxe87UrlY1Ov-DBZVXZJZqCHJLJ5WxdvLpjBA",
-    "notes": "Sayıcı 3.4.6: Mobilyacıda Reçeteler menüsü kaldırıldı (yalnızca ilgili işletme türlerinde görünür)",
+    "version": "3.4.7",
+    "url": "app-3.4.7.asar",
+    "sha256": "dffde038cd524fae7511daf2c3880a538dd89006484817137ead5edb989e1593",
+    "sig": "MvMfNv7pqQfXCYJxXofxq03f0gy1pjtmqExHwv8lH88Pe7znVXUxxmQgyjl--5L9r9bLX59UMLY9Vt9QhYNADA",
+    "notes": "Sayıcı 3.4.7: Güncelleme sonrası yeniden başlatmada çıkan veritabanı modülü bulunamadı hatası düzeltildi",
     "mandatory": false,
-    "publishedAt": "2026-11-29T01:37:12.879Z"
+    "publishedAt": "2026-11-29T02:04:27.202Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T01:37:12.887Z"
+  "updatedAt": "2026-11-29T02:04:27.208Z"
 }
