@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.6.6",
-    "url": "app-3.6.6.asar",
-    "sha256": "5d78731f06d32aa6a3b9e1130b553448bb6ac2b8113be81547971552b874c5e7",
-    "sig": "ZRxPMJ8Pi2lJ1YGkpHicCdJQSD3HnqK8ATJhEc7HXHM0YdUOQMDWWEtT1FRj0Y_Cm1PX6JSec42vH_80r_75DA",
-    "notes": "Sayıcı 3.6.6: Telefon patron panelinde kasa geçmişi (son 14 gün: açılış-kapanış, nakit/kart/havale, sayım farkı)",
+    "version": "3.7.0",
+    "url": "app-3.7.0.asar",
+    "sha256": "7e54fd548bf9b3ed44e86dafafeb18b2661b4d7a5acd522f899b0ed260d54ad6",
+    "sig": "Z1FjDAZ10ZH8DHhIKS8IGSa5gEod5J9G_g_twqDGQaPiVrwOkPSOt0fHIPjsbGnWJdmpw2iQ9d8peGiNnM_UBQ",
+    "notes": "Sayıcı 3.7.0: e-Fatura / e-Arşiv (Uyumsoft) — satıştan tek tuşla fatura (alıcıya göre e-Fatura veya e-Arşiv), PDF, durum takibi, e-Arşiv iptali; gelen faturaları tek tuşla alışa aktarma; müşteri kartında vergi bilgileri. Ayarlar → e-Fatura",
     "mandatory": false,
-    "publishedAt": "2026-11-29T23:34:27.761Z"
+    "publishedAt": "2026-11-30T00:30:18.607Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-29T23:34:27.779Z"
+  "updatedAt": "2026-11-30T00:30:18.621Z"
 }
