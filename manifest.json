@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.12.0",
-    "url": "app-3.12.0.asar",
-    "sha256": "0bb894ff7322f05975e65337e468277cd12ce9d6239050cf25e7d4c885754d2c",
-    "sig": "toW7jiDR5HiDDa8BNVT3kAi65LriUACvOe0SSTipxH4DegXA_D5VOQCX1OUr_Dr-bwbMcwmzPAFiwIl26CRLAQ",
-    "notes": "Sayıcı 3.12.0: Ana sayfada \"Bu ay\" kartı - ay başından bugüne gelirler, giderler, tahsilatlar, kâr (gelir) ve kâr (tahsilat), geçen ayın aynı dönemiyle karşılaştırma • Önemli rakamlar renkli: gelir yeşil, gider/eksi kırmızı, bekleyen turuncu • Rent a Car: rezervasyon düzenle ve sil; teslim sonrası eksik sürücü bilgileri sonradan girilebilir",
+    "version": "3.12.1",
+    "url": "app-3.12.1.asar",
+    "sha256": "d31bc6b908080c120a8a624b5716fdc8e668ccea2de870ae29cab89c5b3ff1b1",
+    "sig": "3ufs80Gk0FdKw62XalPDQQEfHm-TTkOGTbxJztS3FWnw0kyjqV8bqpv33A4sekoM8pn5SQEUTZuflJGu7djJAQ",
+    "notes": "Sayıcı 3.12.1: Rent a Car takvimi - tüm kiralamaların müşteri adı görünür (haftadan önce başlayan, aynı gün dönüp başlayan ve gecikmeli dönen kiralamalar dahil)",
     "mandatory": false,
-    "publishedAt": "2026-11-30T16:59:39.362Z"
+    "publishedAt": "2026-11-30T17:12:05.367Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T16:59:39.379Z"
+  "updatedAt": "2026-11-30T17:12:05.383Z"
 }
