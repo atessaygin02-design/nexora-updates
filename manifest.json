@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.7.0",
-    "url": "app-3.7.0.asar",
-    "sha256": "7e54fd548bf9b3ed44e86dafafeb18b2661b4d7a5acd522f899b0ed260d54ad6",
-    "sig": "Z1FjDAZ10ZH8DHhIKS8IGSa5gEod5J9G_g_twqDGQaPiVrwOkPSOt0fHIPjsbGnWJdmpw2iQ9d8peGiNnM_UBQ",
-    "notes": "Sayıcı 3.7.0: e-Fatura / e-Arşiv (Uyumsoft) — satıştan tek tuşla fatura (alıcıya göre e-Fatura veya e-Arşiv), PDF, durum takibi, e-Arşiv iptali; gelen faturaları tek tuşla alışa aktarma; müşteri kartında vergi bilgileri. Ayarlar → e-Fatura",
+    "version": "3.8.0",
+    "url": "app-3.8.0.asar",
+    "sha256": "a96cb517f95179ba583fc8fee185b7c4175e8bb0376d6ce0c09a0afe149bc941",
+    "sig": "nvbsgvpY8Z-vW7y9ZJeemhsaB1bnoUUWsRCQZsKtLiZXrKHJwVtJClYdQJuREvF8bdQJoy8Aj-dBtfz6i5MLDw",
+    "notes": "Sayıcı 3.8.0: Yeni işletme türü Rent a Car / Araç Kiralama (filo, rezervasyon takvimi, sözleşme, teslim-dönüş, depozito, ek ücretler, ceza-HGS, bakım uyarıları, KABİS takibi) • İşletme türüne gerekmeyen ekranlar menüden gizlenir (ör. rent a car’da Hızlı Satış yok) • Port 4180 doluyken açılış hatası düzeltildi",
     "mandatory": false,
-    "publishedAt": "2026-11-30T00:30:18.607Z"
+    "publishedAt": "2026-11-30T01:33:26.416Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T00:30:18.621Z"
+  "updatedAt": "2026-11-30T01:33:26.422Z"
 }
