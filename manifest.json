@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.11.2",
-    "url": "app-3.11.2.asar",
-    "sha256": "bca0e6cbcfb99e18437956fa254e74ec12a8888df56b904c4a25ed36914a76f5",
-    "sig": "zMQ9wo5MGsYSEo-Vmd6Gip_KyXYnKPgB5gAADa9IFg3T1lKXO9lXN9zb1YtfEIoR2HVjMokfsIPHSkX_VSJ9Ag",
-    "notes": "Sayıcı 3.11.2: Rent a Car KABİS - \"Kopyala ve KABİS aç\" düğmesi kiracı bilgilerini kopyalar ve EGM KABİS giriş sayfasını açar; adres Kiralama Ayarları içinden değiştirilebilir",
+    "version": "3.11.3",
+    "url": "app-3.11.3.asar",
+    "sha256": "c1bb39edbe27fa11f3ebffa78cdfb361cc712f0f4d6eacdf409c0a4832ece9f0",
+    "sig": "XWAxWt2pewuva-ja2XTzPKb219CpPVHGpmHWBqsWzk3XVozKERhSkTa4Tm0TbI-RrbLIKhCWKNEh9lNM0fuCCw",
+    "notes": "Sayıcı 3.11.3: Rent a Car KABİS - listede ve sözleşmede iki düğme: \"KABİS aç\" kiracı bilgilerini kopyalayıp KABİS giriş sayfasını doğrudan açar; \"KABİS\" bilgi penceresini gösterir",
     "mandatory": false,
-    "publishedAt": "2026-11-30T16:23:57.344Z"
+    "publishedAt": "2026-11-30T16:30:03.525Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T16:23:57.361Z"
+  "updatedAt": "2026-11-30T16:30:03.539Z"
 }
