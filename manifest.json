@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.11.0",
-    "url": "app-3.11.0.asar",
-    "sha256": "79a1c24aec54325f749a0bb19f9dd747569513431b0acb4162a7582aa91de140",
-    "sig": "_1Lq8aXKO6vzwHa_xg8__ckepRD0Skeq9j3wOdcRzbgJc3xah97JKFxUT7mB43FHfAjTtGIt6DmhnlRd57dODw",
-    "notes": "Sayıcı 3.11.0: Muhasebe bölümü (tüm işletmeler): özet, gelir tablosu, KDV (hesaplanan / indirilecek), banka-POS-kredi kartı hesapları ve virman, alacak/borç yaşlandırma, hesap hareketleri, muhasebeci dosyası • Rent a Car: acenteler — komisyon oranı, acente carisi, bağlı müşteriler, komisyon ödeme ve acenteden tahsilat • Kiralamada hizmet fiyatı tiklenince açılır ve değiştirilebilir; dönüşte yakıt / geç dönüş / km ücreti elle düzeltilebilir • Hizmet fiyatları Ayarlar’dan düzenlenir",
+    "version": "3.11.1",
+    "url": "app-3.11.1.asar",
+    "sha256": "9c6e7932224d18e55dae5f38681e51f2eea6f3f7e8c236c05d6d7e1f5bc10972",
+    "sig": "M-mSmQ4B9jAZUuuEcc7cutpZ-U8kIODDRbVMPmQc4mUnO0eUWyb8bXJtMyjOxihI2ptJSvrqvL2-yzyNzMdjCA",
+    "notes": "Sayıcı 3.11.1: Muhasebe ekranında tutarlar renkli — artılar (+) yeşil, eksiler (−) kırmızı: gelir tablosu, KDV, banka hesapları, alacak/borç yaşı ve hesap hareketleri kolay takip edilir",
     "mandatory": false,
-    "publishedAt": "2026-11-30T02:39:15.982Z"
+    "publishedAt": "2026-11-30T02:47:46.798Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T02:39:15.983Z"
+  "updatedAt": "2026-11-30T02:47:46.818Z"
 }
