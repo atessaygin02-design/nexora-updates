@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.10.0",
-    "url": "app-3.10.0.asar",
-    "sha256": "c3d119fed124befe7d27b64b5fe460925d0d004053b626d35d63837774558876",
-    "sig": "cz2vgPWcv03E15iu3iu1KDI5oZMvDMfzNSHHeuC5Cfo3Yy2DiP3RBvcuIxDgaq6P-fsa7sKQ8rB4-3PRACSbDw",
-    "notes": "Sayıcı 3.10.0: Sol menüde açılır alt menüler (Araç Kiralama → Bugün / Kiralamalar / Takvim / Filo, Kasa, Raporlar, Ayarlar, e-Fatura…) • Eczane: İlaç Veritabanı — TİTCK e-Reçete listesi ve SGK EK-4/A tek tuşla indirilir (barkod, ATC, etken madde, firma, reçete türü, SGK öder mi), tüm ilaçlar ürün kartı olarak açılır, depo fiyat listesiyle fiyat takibi, satışta sosyal güvence / provizyon • Her tür kendi programı gibi: ilgisiz ayar sekmeleri ve Görevler kaldırıldı",
+    "version": "3.11.0",
+    "url": "app-3.11.0.asar",
+    "sha256": "79a1c24aec54325f749a0bb19f9dd747569513431b0acb4162a7582aa91de140",
+    "sig": "_1Lq8aXKO6vzwHa_xg8__ckepRD0Skeq9j3wOdcRzbgJc3xah97JKFxUT7mB43FHfAjTtGIt6DmhnlRd57dODw",
+    "notes": "Sayıcı 3.11.0: Muhasebe bölümü (tüm işletmeler): özet, gelir tablosu, KDV (hesaplanan / indirilecek), banka-POS-kredi kartı hesapları ve virman, alacak/borç yaşlandırma, hesap hareketleri, muhasebeci dosyası • Rent a Car: acenteler — komisyon oranı, acente carisi, bağlı müşteriler, komisyon ödeme ve acenteden tahsilat • Kiralamada hizmet fiyatı tiklenince açılır ve değiştirilebilir; dönüşte yakıt / geç dönüş / km ücreti elle düzeltilebilir • Hizmet fiyatları Ayarlar’dan düzenlenir",
     "mandatory": false,
-    "publishedAt": "2026-11-30T02:01:30.653Z"
+    "publishedAt": "2026-11-30T02:39:15.982Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T02:01:30.660Z"
+  "updatedAt": "2026-11-30T02:39:15.983Z"
 }
