@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.13.0",
-    "url": "app-3.13.0.asar",
-    "sha256": "0d40654617e3b572b367ec3ef169978cd6e83f99b19721ec89cc2e9af4779dc3",
-    "sig": "i3iv4HEtyucGmzWZFia1eLLMBNpLhbN6x19nQv-EUJ82c5M_Z1-4fXBX0_fyusNnNjqd7TJgimM8HDCBiStaDQ",
-    "notes": "Sayıcı 3.13.0: Rent a Car takviminde sürükle-bırak - rezervasyonu başka güne veya başka araca taşı, son günü sürükleyerek süreyi uzat / kısalt (kiradaki araçta da); her değişiklikte yeni tarih ve tutar onaya sunulur • Gecikmiş (dönmemiş) araçlar takvimde bugüne kadar dolu görünür",
+    "version": "3.14.0",
+    "url": "app-3.14.0.asar",
+    "sha256": "e90c7c14d7b9f34a6db2636998509beabe3a64dfb7224c4377abc46734dc21cf",
+    "sig": "mpiuF0SI9bb_8RavXDagBaycyhS4_z_nLv8apYkWQfe_d_RSV4czlVFYnZyQPztgGZtGmT5pP81lUNqn5tPgDg",
+    "notes": "Sayıcı 3.14.0: Döviz kurları (TCMB, saatlik) ve Dolar/Euro kasası; gelir-gider girişinde açıklama, aranabilir alt kategori, cari (alıcı/satıcı/acente), şube ve kasa seçimi; Muhasebe'de Gelirler ve Giderler sekmeleri; her cari için ekstre (yazdır/Excel); her tabloda kelimeyle arama ve Excel; Excel'ler kalın başlıklı, filtre menülü, pivot özetli; kiralamada ehliyet alış/geçerlilik, uyruk ve pasaport; acente ayrıntıları; ana sayfadaki aylık rakamlara tıklayınca detay; yazılar biraz daha büyük.",
     "mandatory": false,
-    "publishedAt": "2026-11-30T18:17:39.463Z"
+    "publishedAt": "2026-11-30T20:15:54.306Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T18:17:39.469Z"
+  "updatedAt": "2026-11-30T20:15:54.324Z"
 }
