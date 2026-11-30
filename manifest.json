@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.11.1",
-    "url": "app-3.11.1.asar",
-    "sha256": "9c6e7932224d18e55dae5f38681e51f2eea6f3f7e8c236c05d6d7e1f5bc10972",
-    "sig": "M-mSmQ4B9jAZUuuEcc7cutpZ-U8kIODDRbVMPmQc4mUnO0eUWyb8bXJtMyjOxihI2ptJSvrqvL2-yzyNzMdjCA",
-    "notes": "Sayıcı 3.11.1: Muhasebe ekranında tutarlar renkli — artılar (+) yeşil, eksiler (−) kırmızı: gelir tablosu, KDV, banka hesapları, alacak/borç yaşı ve hesap hareketleri kolay takip edilir",
+    "version": "3.11.2",
+    "url": "app-3.11.2.asar",
+    "sha256": "bca0e6cbcfb99e18437956fa254e74ec12a8888df56b904c4a25ed36914a76f5",
+    "sig": "zMQ9wo5MGsYSEo-Vmd6Gip_KyXYnKPgB5gAADa9IFg3T1lKXO9lXN9zb1YtfEIoR2HVjMokfsIPHSkX_VSJ9Ag",
+    "notes": "Sayıcı 3.11.2: Rent a Car KABİS - \"Kopyala ve KABİS aç\" düğmesi kiracı bilgilerini kopyalar ve EGM KABİS giriş sayfasını açar; adres Kiralama Ayarları içinden değiştirilebilir",
     "mandatory": false,
-    "publishedAt": "2026-11-30T02:47:46.798Z"
+    "publishedAt": "2026-11-30T16:23:57.344Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T02:47:46.818Z"
+  "updatedAt": "2026-11-30T16:23:57.361Z"
 }
