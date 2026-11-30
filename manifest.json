@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.12.1",
-    "url": "app-3.12.1.asar",
-    "sha256": "d31bc6b908080c120a8a624b5716fdc8e668ccea2de870ae29cab89c5b3ff1b1",
-    "sig": "3ufs80Gk0FdKw62XalPDQQEfHm-TTkOGTbxJztS3FWnw0kyjqV8bqpv33A4sekoM8pn5SQEUTZuflJGu7djJAQ",
-    "notes": "Sayıcı 3.12.1: Rent a Car takvimi - tüm kiralamaların müşteri adı görünür (haftadan önce başlayan, aynı gün dönüp başlayan ve gecikmeli dönen kiralamalar dahil)",
+    "version": "3.13.0",
+    "url": "app-3.13.0.asar",
+    "sha256": "0d40654617e3b572b367ec3ef169978cd6e83f99b19721ec89cc2e9af4779dc3",
+    "sig": "i3iv4HEtyucGmzWZFia1eLLMBNpLhbN6x19nQv-EUJ82c5M_Z1-4fXBX0_fyusNnNjqd7TJgimM8HDCBiStaDQ",
+    "notes": "Sayıcı 3.13.0: Rent a Car takviminde sürükle-bırak - rezervasyonu başka güne veya başka araca taşı, son günü sürükleyerek süreyi uzat / kısalt (kiradaki araçta da); her değişiklikte yeni tarih ve tutar onaya sunulur • Gecikmiş (dönmemiş) araçlar takvimde bugüne kadar dolu görünür",
     "mandatory": false,
-    "publishedAt": "2026-11-30T17:12:05.367Z"
+    "publishedAt": "2026-11-30T18:17:39.463Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T17:12:05.383Z"
+  "updatedAt": "2026-11-30T18:17:39.469Z"
 }
