@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.18.1",
-    "url": "app-3.18.1.asar",
-    "sha256": "313b7399d7847a6120a73017fa760854fb4451d87f7d45664bed53a81b73ac24",
-    "sig": "1gbcomdL0hHL_pBjOTOV5Ko6Nh9qnN-UFTictiizyQCe7ZNOV7MTj3zjA2fj2fjNck70pwBKdI9hbz6D9Q-NBg",
-    "notes": "Sayıcı 3.18.1: Yazılar bir kademe küçük (varsayılan yüzde 105, Ayarlar > Genel > Yazı boyutu); Muhasebe sade: üstteki sekme düğmeleri kalktı (bölümler sol menüde), Yevmiye ekranı kaldırıldı, açılış / düzeltme fişi Bilanço sekmesinde.",
+    "version": "3.18.2",
+    "url": "app-3.18.2.asar",
+    "sha256": "def0049a5aa76793aade95bcaaeb31930960436f39721da8d0eb01d671a361e6",
+    "sig": "TyC7ATBzJwEACFnGlIe73qBnKOkQHGpn6wV_McCFdzhu1zBgZwvFVIdblBD1d2LnUwdrS2EmAnodbqxIEKxhBQ",
+    "notes": "Sayıcı 3.18.2: Enflasyon düzeltmesi için Yİ-ÜFE endeksleri TCMB EVDS üzerinden otomatik çekilebilir (ücretsiz EVDS API anahtarı ile; anahtar bu bilgisayarda şifreli saklanır, açılışta birkaç günde bir güncellenir).",
     "mandatory": false,
-    "publishedAt": "2026-12-01T03:37:04.599Z"
+    "publishedAt": "2026-12-01T04:03:39.983Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T03:37:04.600Z"
+  "updatedAt": "2026-12-01T04:03:39.999Z"
 }
