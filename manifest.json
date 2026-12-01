@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.17.0",
-    "url": "app-3.17.0.asar",
-    "sha256": "537bf2b83cd3d0f294d68ce16f40f73d024f37058082f39ed1fc39afc56aa3a7",
-    "sig": "Gwma05me7NjGXvLp5GKfCWl0f6O-E3cfZ9FxC0x9YZWAgzz8QvjNkqanqk9h04Qik3i1i8zoB8_pG9j3_-ejAA",
-    "notes": "Sayıcı 3.17.0: e-İhracat faturası (GTİP, teslim şartı, döviz; XML kaydet veya Uyumsoft ile gönder), e-İrsaliye XML (plaka, şoför, taşıyıcı), Muhasebe: Yİ-ÜFE ile enflasyon düzeltmesi ve düzeltme fişi.",
+    "version": "3.18.0",
+    "url": "app-3.18.0.asar",
+    "sha256": "af1c5128533492cd64d2c8629b00c6c5871da6a1acb6bfd4b55a6038a22e230d",
+    "sig": "MqEyDymUhi6C2HiQxkH9qlF0nyM760KJF69GQ2mTnk9yIFUsq1v__M6wANDXol89L-v7FhUXtDwXcqwqvSWbBg",
+    "notes": "Sayıcı 3.18.0: Sol menü ve tüm yazılar daha büyük ve kalın; her tablonun sütununda tek tıkla sıralama (artan / azalan); acente detayında çoğalan arama çubuğu düzeltildi; sipariş, irsaliye, konsinye, ihracat ve genel muhasebe sekmeleri yalnızca ilgili işletme türlerinde görünür.",
     "mandatory": false,
-    "publishedAt": "2026-12-01T00:01:25.072Z"
+    "publishedAt": "2026-12-01T00:25:34.022Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T00:01:25.086Z"
+  "updatedAt": "2026-12-01T00:25:34.042Z"
 }
