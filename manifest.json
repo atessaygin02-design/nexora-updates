@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.16.0",
-    "url": "app-3.16.0.asar",
-    "sha256": "aefa0bb46ff1f44cfdcca2a5704cfde2ac4cb14c55f97d72b0cbd5fc162ea1fd",
-    "sig": "hmAzOrgKzWLsXeeqRdiMgswLQ9XoEyFLLXUiTmqe214iHevczMikfYPkDZXeeiZrnM8NFK_IMsHkKIau-mljBg",
-    "notes": "Sayıcı 3.16.0: Satış / alış faturası işleme; Veresiye artık Cari; Sipariş / İrsaliye ekranı (kısmi sevk, toplu faturalama, konsinye, satın alma talebi, müşteriye özel fiyat listesi); Muhasebe: yevmiye, mizan, bilanço, demirbaş ve amortisman, bordro, işletme defteri, hesap planı, kur farkı faturası; gelir-gider kayıtları tablodan düzenlenebilir; kasa / şube / dövizle tahsilat ve ödeme; Kasa ekranında TL, Dolar, Euro kasaları; yeni acente görünümü; yazı boyutu ayarı (varsayılan yüzde 110).",
+    "version": "3.17.0",
+    "url": "app-3.17.0.asar",
+    "sha256": "537bf2b83cd3d0f294d68ce16f40f73d024f37058082f39ed1fc39afc56aa3a7",
+    "sig": "Gwma05me7NjGXvLp5GKfCWl0f6O-E3cfZ9FxC0x9YZWAgzz8QvjNkqanqk9h04Qik3i1i8zoB8_pG9j3_-ejAA",
+    "notes": "Sayıcı 3.17.0: e-İhracat faturası (GTİP, teslim şartı, döviz; XML kaydet veya Uyumsoft ile gönder), e-İrsaliye XML (plaka, şoför, taşıyıcı), Muhasebe: Yİ-ÜFE ile enflasyon düzeltmesi ve düzeltme fişi.",
     "mandatory": false,
-    "publishedAt": "2026-11-30T23:42:12.483Z"
+    "publishedAt": "2026-12-01T00:01:25.072Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-11-30T23:42:12.489Z"
+  "updatedAt": "2026-12-01T00:01:25.086Z"
 }
