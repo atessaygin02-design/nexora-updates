@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.18.2",
-    "url": "app-3.18.2.asar",
-    "sha256": "def0049a5aa76793aade95bcaaeb31930960436f39721da8d0eb01d671a361e6",
-    "sig": "TyC7ATBzJwEACFnGlIe73qBnKOkQHGpn6wV_McCFdzhu1zBgZwvFVIdblBD1d2LnUwdrS2EmAnodbqxIEKxhBQ",
-    "notes": "Sayıcı 3.18.2: Enflasyon düzeltmesi için Yİ-ÜFE endeksleri TCMB EVDS üzerinden otomatik çekilebilir (ücretsiz EVDS API anahtarı ile; anahtar bu bilgisayarda şifreli saklanır, açılışta birkaç günde bir güncellenir).",
+    "version": "3.18.3",
+    "url": "app-3.18.3.asar",
+    "sha256": "46ff5c4bc99258e79b186e80eed6e9585691c600c7736e618003269b2040578d",
+    "sig": "EwKvyEdpM1rq-QktSswULk3t6kqbIY4eaPhGeUms7Zh0ZD_9Te3l2K1VLfgyfXoDf8cEYgsZHKjMKiWfifN5BA",
+    "notes": "Sayıcı 3.18.3: Yİ-ÜFE için doğru TCMB serisi (TP.TUFE1YI.T1) kullanılıyor; önceki sürümde yanlışlıkla çekilen TÜFE değerleri açılışta kendiliğinden silinip doğru Yİ-ÜFE ile yenilenir. Demirbaş alımı muhasebede bankadan ödenmiş kaydedilir.",
     "mandatory": false,
-    "publishedAt": "2026-12-01T04:03:39.983Z"
+    "publishedAt": "2026-12-01T04:20:57.829Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T04:03:39.999Z"
+  "updatedAt": "2026-12-01T04:20:57.846Z"
 }
