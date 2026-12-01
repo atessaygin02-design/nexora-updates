@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.20.0",
-    "url": "app-3.20.0.asar",
-    "sha256": "72a5c8b18e798bb9ac8af60497ed830d180872fee3fc8e9bd0d3e917685337b5",
-    "sig": "nTJzvltYChlHAaJ1DVmJ3n1JEmay7mKaCKllLnVIWhk-_wDMZlkRczWioptDICaUKnP11obUQCMkc8vR3_EVBQ",
-    "notes": "Sayıcı 3.20.0: Rent a car: Şoförler bölümü (şoförlü kiralama / transfer: ehliyet, SRC, psikoteknik, sağlık raporu takibi ve uyarıları; kiralamaya atama, çakışma kontrolü), menüde Müşteriler. Muhasebe > Alacak / Borç Yaşı: her satırda tahsilat al / ödeme yap ve ekstre.",
+    "version": "3.21.0",
+    "url": "app-3.21.0.asar",
+    "sha256": "3020ce29169d70efd6e77bda8db184964a73cc59691cda0e34fa7922d11c1043",
+    "sig": "kJhPFaAgxR_Syj2L9he1kvMsHQx6YzjUMfmmXhlImb8BmXpeQs-gT3tAEz7XHVFeg8ki1rCesZTSlGzALUEeCQ",
+    "notes": "Sayıcı 3.21.0: Ayarlar işletme türüne göre sadeleşti: mutfak yazıcısı yalnız restoranda, barkodlu terazi tartılı satış yapan türlerde, damga kartı / sadakat puanı / günlük satış hedefi ilgili türlerde, müşteri ekranı ve barkod etiketi yalnız kullanan türlerde görünür.",
     "mandatory": false,
-    "publishedAt": "2026-12-01T05:10:17.907Z"
+    "publishedAt": "2026-12-01T06:28:56.406Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T05:10:17.924Z"
+  "updatedAt": "2026-12-01T06:28:56.420Z"
 }
