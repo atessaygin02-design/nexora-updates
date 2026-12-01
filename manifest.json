@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.19.0",
-    "url": "app-3.19.0.asar",
-    "sha256": "929fec66233e568fb209d8c43cbc89e007ad5078b11fdec6952fb276dc5c3f23",
-    "sig": "u503zmkMpqptYdBw4qOU9LtdaLAZ1KMBTwEE8apG4FW4JFKgE8Pm1LXrmd6G5BNqEmD4wDGm5Koo6SvOpToFBA",
-    "notes": "Sayıcı 3.19.0: Rent a car: Malzeme & Yedek Parça ve Malzeme Stoku ekranları; bakım kaydında stoktan kullanılan malzeme stoktan düşer, maliyeti araç giderine ve Giderlere yazılır. Tüm ekranlarda özet kutucuklarına tıklayınca ilgili liste / sekme açılır (rent a car Bugün: KABİS bekleyen, teslim, dönüş listeleri).",
+    "version": "3.20.0",
+    "url": "app-3.20.0.asar",
+    "sha256": "72a5c8b18e798bb9ac8af60497ed830d180872fee3fc8e9bd0d3e917685337b5",
+    "sig": "nTJzvltYChlHAaJ1DVmJ3n1JEmay7mKaCKllLnVIWhk-_wDMZlkRczWioptDICaUKnP11obUQCMkc8vR3_EVBQ",
+    "notes": "Sayıcı 3.20.0: Rent a car: Şoförler bölümü (şoförlü kiralama / transfer: ehliyet, SRC, psikoteknik, sağlık raporu takibi ve uyarıları; kiralamaya atama, çakışma kontrolü), menüde Müşteriler. Muhasebe > Alacak / Borç Yaşı: her satırda tahsilat al / ödeme yap ve ekstre.",
     "mandatory": false,
-    "publishedAt": "2026-12-01T04:49:18.388Z"
+    "publishedAt": "2026-12-01T05:10:17.907Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T04:49:18.396Z"
+  "updatedAt": "2026-12-01T05:10:17.924Z"
 }
