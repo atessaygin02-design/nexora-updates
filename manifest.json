@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.21.0",
-    "url": "app-3.21.0.asar",
-    "sha256": "3020ce29169d70efd6e77bda8db184964a73cc59691cda0e34fa7922d11c1043",
-    "sig": "kJhPFaAgxR_Syj2L9he1kvMsHQx6YzjUMfmmXhlImb8BmXpeQs-gT3tAEz7XHVFeg8ki1rCesZTSlGzALUEeCQ",
-    "notes": "Sayıcı 3.21.0: Ayarlar işletme türüne göre sadeleşti: mutfak yazıcısı yalnız restoranda, barkodlu terazi tartılı satış yapan türlerde, damga kartı / sadakat puanı / günlük satış hedefi ilgili türlerde, müşteri ekranı ve barkod etiketi yalnız kullanan türlerde görünür.",
+    "version": "3.21.1",
+    "url": "app-3.21.1.asar",
+    "sha256": "e09bb387df4f33450d37d3b88b63c4ed46273a90ec31c045e1a0a3b1feb10c6d",
+    "sig": "EcFV7Dy8FMelR42S8IIN7pUMXxJ2XQZbO1oKMP1HiVSfWupg3eIhEKRMYilT7SsxCmpxu55mK90OJkrMPlCDCA",
+    "notes": "Sayıcı 3.21.1: Mizan, Bilanço ve Bordro sekmeleri sadeleştirme için tüm işletme türlerinde menüden ve Muhasebe ekranından kaldırıldı.",
     "mandatory": false,
-    "publishedAt": "2026-12-01T06:28:56.406Z"
+    "publishedAt": "2026-12-01T11:46:36.079Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T06:28:56.420Z"
+  "updatedAt": "2026-12-01T11:46:36.094Z"
 }
