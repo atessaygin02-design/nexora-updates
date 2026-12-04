@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.21.1",
-    "url": "app-3.21.1.asar",
-    "sha256": "e09bb387df4f33450d37d3b88b63c4ed46273a90ec31c045e1a0a3b1feb10c6d",
-    "sig": "EcFV7Dy8FMelR42S8IIN7pUMXxJ2XQZbO1oKMP1HiVSfWupg3eIhEKRMYilT7SsxCmpxu55mK90OJkrMPlCDCA",
-    "notes": "Sayıcı 3.21.1: Mizan, Bilanço ve Bordro sekmeleri sadeleştirme için tüm işletme türlerinde menüden ve Muhasebe ekranından kaldırıldı.",
+    "version": "3.21.2",
+    "url": "app-3.21.2.asar",
+    "sha256": "f28ac58a7ea9900f020e0240ffa9690a5815428d4cae052a60955cc931cc64fe",
+    "sig": "EqFQf3bwg0Zb8DhHVFuPnndJ68H19f6NzOWOCtHiLYSImdmukUgimwq45-bQE8Svs2yMvxD2ewUzEmRlxhkzDQ",
+    "notes": "Yeni arayüz: Kurumsal açık tema ve 3 tema seçeneği, IBM Plex yazı tipi, hızlı satışta sayfalı ürün listesi.",
     "mandatory": false,
-    "publishedAt": "2026-12-01T11:46:36.079Z"
+    "publishedAt": "2026-12-04T10:56:07.857Z"
   },
   "kill": {
     "all": false,
@@ -25,5 +25,5 @@
       "revoked": false
     }
   },
-  "updatedAt": "2026-12-01T11:46:36.094Z"
+  "updatedAt": "2026-12-04T10:56:07.869Z"
 }
