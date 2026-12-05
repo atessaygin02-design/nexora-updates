@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.22.1",
-    "url": "app-3.22.1.asar",
-    "sha256": "ca6d5f483037455d4ba6b6d33257eb1666689dea6ac52cfe1549aa00c344a4e4",
-    "sig": "kY4iisNUP-vs7wjeqK5QdPoDdKHq29_1sPiRMitolbR3xr2InY2FbVAsVRpPidroJHNKtyTp9_ecS1mWYUOoDQ",
-    "notes": "Bayiden alınan lisanslarda destek için bayinin adı ve telefonu gösterilir. Küçük iyileştirmeler.",
+    "version": "3.22.2",
+    "url": "app-3.22.2.asar",
+    "sha256": "7b0fc23b90ab75323697b07749aa156fdd4d386fb6259b07d15867ecfe079dcc",
+    "sig": "poCSz5oXePmvhS8YJfY7Or0RuoycAVjtjA0u8a2sS3hh6hafTW7XoXjEGWL2_9PZzrzd4CtQS3XRA_VmiLZbAA",
+    "notes": "Paket içerikleri güncellendi: paketinizde olmayan özellikler menüde kilitli görünür, açınca paket bilgisini ve satıcınızı gösterir. Ayarlar sekmeleri gruplandı. Güvenlik iyileştirmeleri.",
     "mandatory": false,
-    "publishedAt": "2026-12-05T09:45:27.467Z"
+    "publishedAt": "2026-12-05T11:03:33.225Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-05T09:45:27.469Z",
+  "updatedAt": "2026-12-05T11:03:33.227Z",
   "revokedMachines": []
 }
