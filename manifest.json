@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.21.2",
-    "url": "app-3.21.2.asar",
-    "sha256": "f28ac58a7ea9900f020e0240ffa9690a5815428d4cae052a60955cc931cc64fe",
-    "sig": "EqFQf3bwg0Zb8DhHVFuPnndJ68H19f6NzOWOCtHiLYSImdmukUgimwq45-bQE8Svs2yMvxD2ewUzEmRlxhkzDQ",
-    "notes": "Yeni arayüz: Kurumsal açık tema ve 3 tema seçeneği, IBM Plex yazı tipi, hızlı satışta sayfalı ürün listesi.",
+    "version": "3.22.0",
+    "url": "app-3.22.0.asar",
+    "sha256": "ac30c9eeba63ac12928f09b3fb9f6c93ae5e5db5681613b5e609ee6494975a33",
+    "sig": "Ey3P5HuWHu4AD5kF38L62G9x8CTq9ldYDjcx_7vJYP6S1UFCR_kTdJPUCah4-z2aJ8lHAVpr-fMGetYpygiJCw",
+    "notes": "Abonelik paketleri (Esnaf, İşletme, Plus), deneme süresi 15 gün. Süre bitince 7 gün uyarı, sonra salt okunur mod (kayıtlar, rapor ve Excel açık kalır). Lisans yenilemesi internetten otomatik alınır.",
     "mandatory": false,
-    "publishedAt": "2026-12-04T10:56:07.857Z"
+    "publishedAt": "2026-12-05T04:42:01.224Z"
   },
   "kill": {
     "all": false,
@@ -17,13 +17,7 @@
   "offlineGraceDays": 0,
   "message": "",
   "licenses": {},
-  "activations": {
-    "EF7D-15EE-C7B7-5AC3": {
-      "name": "SAYGINLAR",
-      "until": "",
-      "issuedAt": "2026-11-20T18:35:38.764Z",
-      "revoked": false
-    }
-  },
-  "updatedAt": "2026-12-04T10:56:07.869Z"
+  "activations": {},
+  "updatedAt": "2026-12-05T04:42:01.236Z",
+  "revokedMachines": []
 }
