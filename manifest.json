@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.22.0",
-    "url": "app-3.22.0.asar",
-    "sha256": "ac30c9eeba63ac12928f09b3fb9f6c93ae5e5db5681613b5e609ee6494975a33",
-    "sig": "Ey3P5HuWHu4AD5kF38L62G9x8CTq9ldYDjcx_7vJYP6S1UFCR_kTdJPUCah4-z2aJ8lHAVpr-fMGetYpygiJCw",
-    "notes": "Abonelik paketleri (Esnaf, İşletme, Plus), deneme süresi 15 gün. Süre bitince 7 gün uyarı, sonra salt okunur mod (kayıtlar, rapor ve Excel açık kalır). Lisans yenilemesi internetten otomatik alınır.",
+    "version": "3.22.1",
+    "url": "app-3.22.1.asar",
+    "sha256": "ca6d5f483037455d4ba6b6d33257eb1666689dea6ac52cfe1549aa00c344a4e4",
+    "sig": "kY4iisNUP-vs7wjeqK5QdPoDdKHq29_1sPiRMitolbR3xr2InY2FbVAsVRpPidroJHNKtyTp9_ecS1mWYUOoDQ",
+    "notes": "Bayiden alınan lisanslarda destek için bayinin adı ve telefonu gösterilir. Küçük iyileştirmeler.",
     "mandatory": false,
-    "publishedAt": "2026-12-05T04:42:01.224Z"
+    "publishedAt": "2026-12-05T09:45:27.467Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-05T04:42:01.236Z",
+  "updatedAt": "2026-12-05T09:45:27.469Z",
   "revokedMachines": []
 }
