@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.22.3",
-    "url": "app-3.22.3.asar",
-    "sha256": "885365e986cb1c7dca0a9b8db76a4edeeabb9833995bc506557b52b2d8a4150a",
-    "sig": "_Wg5rVQwHtuAWbiUCtwxwHEehy-oWfQWSFlUm3-ynsrFMJmI69c5lrMtx9XYlqpBAvhdb8zXRb59P6BNMeOfAg",
-    "notes": "Ayarlarda varsayılan KDV oranı artık elle yazılabilir (ör. %8). Faturada elle girilmiş oranlar doğru görünür.",
+    "version": "3.23.0",
+    "url": "app-3.23.0.asar",
+    "sha256": "70206ce3861c4e92f642c6d7244c4af5faf51f30d141e29be88f1e7c2dfdfd0a",
+    "sig": "9_mjr19ivDZipOFFLpiavGfP_6SwBUAek6zZgn2k3zx19Q1BNHE2dA_pgDBNqrPQBGDPP9VXKX9o-loUFI8JCQ",
+    "notes": "n11 ve Hepsiburada mağazalarına da stok gönderilebilir. Ayarlar → Pazaryeri'nden açılır, kapalı gelir. \"Stok Karşılaştır\" ile önce farkları görebilirsiniz.",
     "mandatory": false,
-    "publishedAt": "2026-12-05T11:09:40.553Z"
+    "publishedAt": "2026-12-13T08:34:38.851Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-05T11:09:40.554Z",
+  "updatedAt": "2026-12-13T08:34:38.864Z",
   "revokedMachines": []
 }
