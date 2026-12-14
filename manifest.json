@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.24.0",
-    "url": "app-3.24.0.asar",
-    "sha256": "6ad0d7e6038ecb7476f4770ddb7234bb6eb315b6edddad4f4efd2a8cf16d509c",
-    "sig": "w39KFAtgaRuVZoZfHmu_yV4LG9TmGRoLShw-ccwPDbqHzVx1ucYKzvW2SImSYhlFhHqBn6mFWm9Za9VxkaAiAQ",
-    "notes": "Bu güncellemede 76 hata düzeltildi. Fatura, sipariş ve irsaliye pencereleri artık açılıyor. İade sonrası ciro, sepet indiriminde KDV ve \"1.500\" gibi yazılan tutarlar doğru hesaplanıyor. Bu bilgisayardaki otomatik yedek artık düzenli alınıyor.\nYeni: e-Fatura ve e-Arşiv faturanızı ücretsiz GİB portallarından keserken fatura bilgileri ekranın yanında hazır durur.",
+    "version": "3.24.1",
+    "url": "app-3.24.1.asar",
+    "sha256": "b7f74e977ba0ec70ae711f2a6a0ef739bb8cbff8c94fb206808bf95ef597f592",
+    "sig": "C-xhX3_RVEDfzY4vm1SMsvjTKALIG1CbTaUP5q9qQXcn0jwuQzbenXRmA_D9I7WppmMi4-V8_ZBlidEB0e4mAA",
+    "notes": "Güvenlik güncellemesi.\nVarsayılan şifreyi (admin123) kullanan hesaplardan ilk girişte yeni şifre belirlemesi istenir; yeni şifrenizi bir yere not edin.\nKasiyerler yalnızca kendi işleri için gereken bilgileri görür. Kullanıcılar kendilerinde olmayan bir yetkiyi başkasına veremez.",
     "mandatory": false,
-    "publishedAt": "2026-12-13T23:40:35.694Z"
+    "publishedAt": "2026-12-14T02:48:26.142Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-13T23:40:35.705Z",
+  "updatedAt": "2026-12-14T02:48:26.143Z",
   "revokedMachines": []
 }
