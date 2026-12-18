@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.24.1",
-    "url": "app-3.24.1.asar",
-    "sha256": "b7f74e977ba0ec70ae711f2a6a0ef739bb8cbff8c94fb206808bf95ef597f592",
-    "sig": "C-xhX3_RVEDfzY4vm1SMsvjTKALIG1CbTaUP5q9qQXcn0jwuQzbenXRmA_D9I7WppmMi4-V8_ZBlidEB0e4mAA",
-    "notes": "Güvenlik güncellemesi.\nVarsayılan şifreyi (admin123) kullanan hesaplardan ilk girişte yeni şifre belirlemesi istenir; yeni şifrenizi bir yere not edin.\nKasiyerler yalnızca kendi işleri için gereken bilgileri görür. Kullanıcılar kendilerinde olmayan bir yetkiyi başkasına veremez.",
+    "version": "3.24.2",
+    "url": "app-3.24.2.asar",
+    "sha256": "25870082474f47bf7a9389962bd26ea0bf8fe88890229f787a82f0a56e780f3b",
+    "sig": "Z3UjHVOqqqOy50-wClPgW6rWiFjQSpCNzF16pRSayIv0aMSrQxB-jwrfD_btlbflvyVDDwlSJiykOedL0mnvCA",
+    "notes": "Sayıcı artık ERP programı olarak anılıyor: pencere başlığı, giriş ekranı ve Ayarlar → Hakkında bölümü yeni adı gösterir.\nProgramın işleyişinde ve verilerinizde değişiklik yok.",
     "mandatory": false,
-    "publishedAt": "2026-12-14T02:48:26.142Z"
+    "publishedAt": "2026-12-18T16:36:30.891Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-14T02:48:26.143Z",
+  "updatedAt": "2026-12-18T16:36:30.909Z",
   "revokedMachines": []
 }
