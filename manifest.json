@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.24.2",
-    "url": "app-3.24.2.asar",
-    "sha256": "25870082474f47bf7a9389962bd26ea0bf8fe88890229f787a82f0a56e780f3b",
-    "sig": "Z3UjHVOqqqOy50-wClPgW6rWiFjQSpCNzF16pRSayIv0aMSrQxB-jwrfD_btlbflvyVDDwlSJiykOedL0mnvCA",
-    "notes": "Sayıcı artık ERP programı olarak anılıyor: pencere başlığı, giriş ekranı ve Ayarlar → Hakkında bölümü yeni adı gösterir.\nProgramın işleyişinde ve verilerinizde değişiklik yok.",
+    "version": "3.25.0",
+    "url": "app-3.25.0.asar",
+    "sha256": "a8da8ae5e85721ba8cce2f3b6f4cb023d267997fe5996f0ba3ddd7976f64d244",
+    "sig": "AGffpJUuCQMRCeuraU_A5H9nm5lSLTOBkPmdY0E0Ka5xRYivA0Bn0224jAJ6cE2nn-Zw_IGFPboygvUUXIi9DQ",
+    "notes": "Kayıtlar kendi penceresinde: müşteri, tedarikçi, ürün, fiş, fatura, teklif ve diğerleri ayrı pencerede, sekmelerle açılır ve düzenlenir.\nKurumsal özellikler: yeni roller, onaylar, güçlü şifre, isteğe bağlı iki adımlı doğrulama, dönem kapama, yevmiye / kebir / mizan Excel'i, KVKK.\ne-Fatura ve e-Arşiv programdan hazırlanır, her belge 1 kontör. İnternet kesilince kasa satışa devam eder.",
     "mandatory": false,
-    "publishedAt": "2026-12-18T16:36:30.891Z"
+    "publishedAt": "2026-12-22T08:05:37.657Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-18T16:36:30.909Z",
+  "updatedAt": "2026-12-22T08:05:37.659Z",
   "revokedMachines": []
 }
