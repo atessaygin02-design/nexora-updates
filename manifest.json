@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.26.0",
-    "url": "app-3.26.0.asar",
-    "sha256": "0d070857d3bfacee01e339a78c695ae93369b17ad389aed5ef316ceb71d6074f",
-    "sig": "SSx-J0ZwxpJKvL2WUySuhZ2BFeOdJp63ASNrI34j28W_dDb_N1rb2X0pt3lensatE6YaIQDcTykG9SCYfTkLCg",
-    "notes": "e-Arşiv faturası daha kolay: portal Sayıcı'nın içinde açılır, \"Formu doldur\" alıcıyı, ürünleri ve KDV'yi forma yazar. Faturayı kontrol edip portalda kendiniz onaylarsınız.\nEkranlar ve kayıtlar her zaman kendi penceresinde açılır.",
+    "version": "3.27.0",
+    "url": "app-3.27.0.asar",
+    "sha256": "14d2d68c62f2058956b07d12974cdb225e17fcd5cfb789d26a505aecaf5ec793",
+    "sig": "QgE4z9_5CcsCMUd8XQdsyQ_fCZVO-mS0ofHQmV-7cRJmqIAXIY1oAF-pXwHCJIIeZkoC7g2EZdak2VAWY5cIDA",
+    "notes": "Kâr her ekranda aynı hesaplanır: satıştan KDV ve KDV hariç maliyet düşülür. Geçmiş günlerin kârı da bu hesapla gösterilir, eski rakamlar değişebilir.\nKasiyer alış fiyatını ve kârı görmez, ürün silemez. İsterseniz Kullanıcılar ekranından bu yetkileri açabilirsiniz.\nMuhasebe ayrı pencerede açılınca Demirbaş, Hesap Hareketleri ve diğer bölümlere üstteki düğmelerden girilir.\nSatış kartından iade ve iptalde çıkan hata düzeltildi, iade fişi yazdırılır.\nKayıtlı bir barkodla hızlı ürün eklenince ikinci ürün açılmaz.",
     "mandatory": false,
-    "publishedAt": "2026-12-22T10:25:14.877Z"
+    "publishedAt": "2026-12-22T16:29:26.847Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-22T10:25:14.878Z",
+  "updatedAt": "2026-12-22T16:29:26.854Z",
   "revokedMachines": []
 }
