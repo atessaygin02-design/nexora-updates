@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.25.0",
-    "url": "app-3.25.0.asar",
-    "sha256": "a8da8ae5e85721ba8cce2f3b6f4cb023d267997fe5996f0ba3ddd7976f64d244",
-    "sig": "AGffpJUuCQMRCeuraU_A5H9nm5lSLTOBkPmdY0E0Ka5xRYivA0Bn0224jAJ6cE2nn-Zw_IGFPboygvUUXIi9DQ",
-    "notes": "Kayıtlar kendi penceresinde: müşteri, tedarikçi, ürün, fiş, fatura, teklif ve diğerleri ayrı pencerede, sekmelerle açılır ve düzenlenir.\nKurumsal özellikler: yeni roller, onaylar, güçlü şifre, isteğe bağlı iki adımlı doğrulama, dönem kapama, yevmiye / kebir / mizan Excel'i, KVKK.\ne-Fatura ve e-Arşiv programdan hazırlanır, her belge 1 kontör. İnternet kesilince kasa satışa devam eder.",
+    "version": "3.26.0",
+    "url": "app-3.26.0.asar",
+    "sha256": "0d070857d3bfacee01e339a78c695ae93369b17ad389aed5ef316ceb71d6074f",
+    "sig": "SSx-J0ZwxpJKvL2WUySuhZ2BFeOdJp63ASNrI34j28W_dDb_N1rb2X0pt3lensatE6YaIQDcTykG9SCYfTkLCg",
+    "notes": "e-Arşiv faturası daha kolay: portal Sayıcı'nın içinde açılır, \"Formu doldur\" alıcıyı, ürünleri ve KDV'yi forma yazar. Faturayı kontrol edip portalda kendiniz onaylarsınız.\nEkranlar ve kayıtlar her zaman kendi penceresinde açılır.",
     "mandatory": false,
-    "publishedAt": "2026-12-22T08:05:37.657Z"
+    "publishedAt": "2026-12-22T10:25:14.877Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-22T08:05:37.659Z",
+  "updatedAt": "2026-12-22T10:25:14.878Z",
   "revokedMachines": []
 }
