@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.29.0",
-    "url": "app-3.29.0.asar",
-    "sha256": "595250258053f793d9342c062c9893741616a2002671b14d1fb5a54aec6fdf11",
-    "sig": "rsKGYMEz-d2FYhhU9_tK5wVWhdBwdIqzZ4VGDPpt_UW5O0ZdIQOUcY5Ne0oIj76TClHnO4nIYA2efRXEgE0PCw",
-    "notes": "Yeni lisans düzeni: program süresiz çalışır, ilk 12 ay güncelleme dahildir. Eski abonelikler aynen devam eder.\nGüncelleme süresi biten program elindeki sürümle çalışmaya devam eder; yeni sürümler yıllık güncelleme paketiyle açılır.\nAyarlar → Hakkında bölümünde güncellemelerin hangi tarihe kadar açık olduğu yazar.",
+    "version": "3.30.0",
+    "url": "app-3.30.0.asar",
+    "sha256": "c7dd9915397489715d697bff03dcf75bce82a432ebfabd25f5819b3cd1d44f64",
+    "sig": "NExKojzp2DBoYJCDE9cYNQ_NOBCveKjwrGP1jUOl_zdn9u-RUIkM6-e34pI_UNmXjKkn44l-z5aEvPiOq4FqCw",
+    "notes": "Asistan (Ctrl+J): yazdığınız cümleyle ekran açar, işlemi hazırlar, siz onaylayınca yapar. Kayıtlarınızla ilgili sorulara da cevap verir.\nRenk ve beden: her seçeneğin stoğu ayrı tutulur.\nTrendyol, WooCommerce, Shopify ve ikas: ürün açma, sipariş alma ve iki yönlü stok.\nYeni internet mağazası sayfası ve telefondan dükkân paneli.\nPOS cihazı bağlantıları (Beko, Hugin, iyzico, Ödeal) ve telefondan mal girişi.\nKasiyer fiyatı elle değiştirirse yönetici onayı istenir; şube ve kasiyer yetkileri sıkılaştırıldı.",
     "mandatory": false,
-    "publishedAt": "2026-12-22T18:05:24.806Z"
+    "publishedAt": "2026-12-24T10:53:11.739Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-22T18:05:24.880Z",
+  "updatedAt": "2026-12-24T10:53:11.884Z",
   "revokedMachines": []
 }
