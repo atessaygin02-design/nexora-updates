@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.30.0",
-    "url": "app-3.30.0.asar",
-    "sha256": "c7dd9915397489715d697bff03dcf75bce82a432ebfabd25f5819b3cd1d44f64",
-    "sig": "NExKojzp2DBoYJCDE9cYNQ_NOBCveKjwrGP1jUOl_zdn9u-RUIkM6-e34pI_UNmXjKkn44l-z5aEvPiOq4FqCw",
-    "notes": "Asistan (Ctrl+J): yazdığınız cümleyle ekran açar, işlemi hazırlar, siz onaylayınca yapar. Kayıtlarınızla ilgili sorulara da cevap verir.\nRenk ve beden: her seçeneğin stoğu ayrı tutulur.\nTrendyol, WooCommerce, Shopify ve ikas: ürün açma, sipariş alma ve iki yönlü stok.\nYeni internet mağazası sayfası ve telefondan dükkân paneli.\nPOS cihazı bağlantıları (Beko, Hugin, iyzico, Ödeal) ve telefondan mal girişi.\nKasiyer fiyatı elle değiştirirse yönetici onayı istenir; şube ve kasiyer yetkileri sıkılaştırıldı.",
+    "version": "3.30.1",
+    "url": "app-3.30.1.asar",
+    "sha256": "83151fb9d72759347c08d1867a6818d4cecafc083b2cde942563126d55dbf779",
+    "sig": "eD5MeWQJ8dziYYTMk3HaY2JisQajCM6PqC2ir2ILZnBCAwdOYKPFu1aboQ4ZpjO2_rDbxRy7NVRDViW9xOr0Bg",
+    "notes": "Açıklama ve yardımcı yazılar üç temada da daha koyu ve okunaklı.",
     "mandatory": false,
-    "publishedAt": "2026-12-24T10:53:11.739Z"
+    "publishedAt": "2026-12-24T12:09:24.317Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-24T10:53:11.884Z",
+  "updatedAt": "2026-12-24T12:09:24.408Z",
   "revokedMachines": []
 }
