@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.30.2",
-    "url": "app-3.30.2.asar",
-    "sha256": "aeb380f0fee79fe2379a747fe4d675e4841982841762eb6a58bb45e8c58a0fda",
-    "sig": "d3DNKhR8N4CnEQtyy-RNlBc3z9PTHv6NfY38blEGyfuAmwdqDia9tCChYBM0AKWVHtATdSLGAJYZsZFcebO4BQ",
-    "notes": "Logo her temada kendi renkleriyle ve okunaklı. Stok, kasa ve işlem kayıtlarında kalan İngilizce yazılar Türkçe oldu.",
+    "version": "3.30.3",
+    "url": "app-3.30.3.asar",
+    "sha256": "6021ca8fd84013fd9073186f579a6ffd06bc2a0c5f669fd22ea9c483085669c0",
+    "sig": "3BJxDDg_s6NsL_ZjFOiMNnA8nEFzmWvKf_kslpi05opeNYhmWuFt1JGm0nyJ2vaLQE6ZI-mNRJUIJn0maZrwAQ",
+    "notes": "Asistan teslimi yaklaşan siparişleri, servisleri, gelecek malları, teklifleri ve vadeleri söyler. Borç listesinden doğrudan tahsilat yapılır, listelerdeki kayıtlara tıklanınca kartı açılır. Tedarikçi ekstresi düzeltildi, çift tıklamada kayıt iki kez yazılmaz.",
     "mandatory": false,
-    "publishedAt": "2026-12-24T13:38:45.696Z"
+    "publishedAt": "2026-12-25T08:23:44.374Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-24T13:38:45.789Z",
+  "updatedAt": "2026-12-25T08:23:44.454Z",
   "revokedMachines": []
 }
