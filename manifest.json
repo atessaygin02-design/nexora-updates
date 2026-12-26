@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.30.4",
-    "url": "app-3.30.4.asar",
-    "sha256": "4334f6fe899bd9027adb85a7faa1e36db73143a6dda65f8fa30b7836851ed6e7",
-    "sig": "koqZM3QdFff5aNhpprAK1jK3i-5mew7GVf1OvpvxZC5dxA04KY9mPflOeAISh-F5g0IT06UFSpO51hxAz6FlDg",
-    "notes": "Araç kiralamada teslim ve dönüş fotoğrafı telefondan ya da bilgisayardan eklenir, yedeğe de girer. Şubelere açılış saati yazılır, geç açılan ya da açılmayan şube ana sayfada uyarı olarak görünür.",
+    "version": "3.30.5",
+    "url": "app-3.30.5.asar",
+    "sha256": "d1d1968e526b5ac96981864bb248678a9148b9cd8b954dad416860173d300afc",
+    "sig": "XVTAKutgUViOCzlLi4ibLiYoeOlQmC1zULF7BmXxJj1IkjDElby1CStt1ZVIo2U93A2SVoL0ac5QQsizCTI5Aw",
+    "notes": "Alış faturası telefonla çekilen fotoğraftan girilir; kontrol edip onaylamadan kayıt yazılmaz. Başka programlardan alınan Excel listeleri tanınır. Asistan daha çok cümleyi anlar, satış ve sipariş listesi çıkarır, Excel ve fatura fotoğrafı alır.",
     "mandatory": false,
-    "publishedAt": "2026-12-26T09:57:15.600Z"
+    "publishedAt": "2026-12-26T12:37:09.596Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-26T09:57:15.747Z",
+  "updatedAt": "2026-12-26T12:37:09.805Z",
   "revokedMachines": []
 }
