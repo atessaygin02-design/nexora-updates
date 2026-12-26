@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.30.3",
-    "url": "app-3.30.3.asar",
-    "sha256": "6021ca8fd84013fd9073186f579a6ffd06bc2a0c5f669fd22ea9c483085669c0",
-    "sig": "3BJxDDg_s6NsL_ZjFOiMNnA8nEFzmWvKf_kslpi05opeNYhmWuFt1JGm0nyJ2vaLQE6ZI-mNRJUIJn0maZrwAQ",
-    "notes": "Asistan teslimi yaklaşan siparişleri, servisleri, gelecek malları, teklifleri ve vadeleri söyler. Borç listesinden doğrudan tahsilat yapılır, listelerdeki kayıtlara tıklanınca kartı açılır. Tedarikçi ekstresi düzeltildi, çift tıklamada kayıt iki kez yazılmaz.",
+    "version": "3.30.4",
+    "url": "app-3.30.4.asar",
+    "sha256": "4334f6fe899bd9027adb85a7faa1e36db73143a6dda65f8fa30b7836851ed6e7",
+    "sig": "koqZM3QdFff5aNhpprAK1jK3i-5mew7GVf1OvpvxZC5dxA04KY9mPflOeAISh-F5g0IT06UFSpO51hxAz6FlDg",
+    "notes": "Araç kiralamada teslim ve dönüş fotoğrafı telefondan ya da bilgisayardan eklenir, yedeğe de girer. Şubelere açılış saati yazılır, geç açılan ya da açılmayan şube ana sayfada uyarı olarak görünür.",
     "mandatory": false,
-    "publishedAt": "2026-12-25T08:23:44.374Z"
+    "publishedAt": "2026-12-26T09:57:15.600Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-25T08:23:44.454Z",
+  "updatedAt": "2026-12-26T09:57:15.747Z",
   "revokedMachines": []
 }
