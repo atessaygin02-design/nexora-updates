@@ -1,13 +1,13 @@
 {
   "app": "Nexora",
   "latest": {
-    "version": "3.30.6",
-    "url": "app-3.30.6.asar",
-    "sha256": "f3352e89e7f96c900a708dfa53110b542beeb92dd53a879006a9d5bbbd86136c",
-    "sig": "2xRZclqr9Ki43HWFVL_vAPEoIAZC1qlZu1KrGOwMDKonNrvfWzLIR5P6zA331yoFMmyls-Rk5MUuEKlcTZSkCg",
-    "notes": "Dükkânınıza kendi temanızı yapabilirsiniz: renk skalası ana renkten kendiliğinden oluşur, renkler ve yazı tipi tek tek değiştirilir, kaydedilen temalar hazırların yanında durur. İkinci ekranda kendi logonuz ve yazılarınız görünür. Kasiyer, parasını kasaya almadan karşılıksız çeki kapatamaz; dövizli tahsilatta kayıtlı kurdan yüksek kur kabul edilmez.",
+    "version": "3.31.0",
+    "url": "app-3.31.0.asar",
+    "sha256": "0d6b7ec89b8ded88086b144be0d3233937f2ac468beb0c1013045a2dc961b43d",
+    "sig": "dsELAphekmpYqnosp34CN_xsn5EQgbeugzklIjWHp-5vL1ocLr_he25BctJheTjUig-lupTfSgTVzm6s_L1JAw",
+    "notes": "Kafe ve restoran: mutfak ve bar ayrı ekran ve fiş, ikram, rezervasyon defteri, dükkân Wi-Fi ağında karekod menü (menüden sipariş verilmez), garson çağırma, vardiya planı. Kurulum sihirbazı işletme türüne göre yenilendi. Telefon ekranı işletme türüne göre düzenlendi. Alış faturası PDF, XML, Excel ve fotoğraf gibi dosyalardan okunur. Ekranlar canlandı; Ayarlar, Genel bölümünden kapatılabilir.",
     "mandatory": false,
-    "publishedAt": "2026-12-26T18:15:31.258Z"
+    "publishedAt": "2026-12-27T17:34:26.251Z"
   },
   "kill": {
     "all": false,
@@ -18,6 +18,6 @@
   "message": "",
   "licenses": {},
   "activations": {},
-  "updatedAt": "2026-12-26T18:15:31.378Z",
+  "updatedAt": "2026-12-27T17:34:26.450Z",
   "revokedMachines": []
 }
